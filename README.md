@@ -32,6 +32,8 @@ Created a visual dashboard to present insights clearly.
 3. Run all cells  
 
 ## Author
-Karan Kumar Chauhan 
-B.Tech CSE-Data Science
+**Karan Kumar Chauhan**
+
+- GitHub: [@coderrzkaran18](https://github.com/coderrzkaran18)
+- LinkedIn: [Karan Chauhan](https://linkedin.com/in/krn18)
 
